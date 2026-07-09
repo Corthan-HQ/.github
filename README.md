@@ -11,9 +11,9 @@ We are a dual-threat organization bridging the gap between scalable software eng
 * **UI/UX Prototyping:** Figma (Dev Mode Enabled)
 
 ### 🚀 Active Operations
-* **TensorCalc:** Designing and iterating on advanced computational software applications.
+* **Mergix:** An applied tech product by Corthan. Check out the live preview: [mergix.lovable.app](https://mergix.lovable.app/)
+* **Clafra AI:** A specialized video cleanup and editing platform designed for precise segment redaction, blurring, and visual cut-outs.
 * **Corthan Media:** Scaling a dedicated digital media and technology channel backed by a community of 1.8k+ subscribers.
-
 ### 📫 Connect With Us
-* **YouTube:** https://www.youtube.com/@corthanmedia
+* **YouTube:** [Corthan Media](https://www.youtube.com/@corthanmedia)
 * **Business Inquiries:** inquires.corthan@gmail.com
