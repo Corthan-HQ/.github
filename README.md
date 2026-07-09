@@ -12,7 +12,7 @@ We are a dual-threat organization bridging the gap between scalable software eng
 
 ### 🚀 Active Operations
 * **Mergix:** An applied tech product by Corthan. Check out the live preview: [mergix.lovable.app](https://mergix.lovable.app/)
-* **Clafra AI:** A specialized video cleanup and editing platform designed for precise segment redaction, blurring, and visual cut-outs.
+* **Cleafra AI:** A specialized video cleanup and editing platform designed for precise segment redaction, blurring, and visual cut-outs.
 * **Corthan Media:** Scaling a dedicated digital media and technology channel backed by a community of 1.8k+ subscribers.
 ### 📫 Connect With Us
 * **YouTube:** [Corthan Media](https://www.youtube.com/@corthanmedia)
